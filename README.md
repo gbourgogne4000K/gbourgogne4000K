@@ -1,0 +1,52 @@
+### Hi, I'm Guillaume Bourgogne :wave:
+
+Entrepreneur, humanitarian, and builder. I run a supermarket in rural France by day, and ship SaaS + disaster-response tools from 9PM to 2AM.
+
+---
+
+### About
+
+Since 2017, my path has been guided by one mission: bridging the gap between those who have the means to act and those who need that action the most.
+My professional background is rooted in strategic intelligence, complex project management, and entrepreneurship. I run a supermarket in rural France, which has become both a community hub and a testing ground for scalable retail innovations. I'm also involved in Rotary International: member of the Beirut Cedars club (Lebanon), Board Member of DNA-RAG (Disaster Network of Assistance RAG), and Past Global Program Director of RAGCED.
+
+> Real, lasting change comes from listening deeply, acting intelligently, and empowering others without creating dependency.
+
+---
+
+### :books: Books
+
+| Book | About | Language |
+|---|---|---|
+| **Rotary Disaster — A Field Guide for Clubs** | Autonomous disaster-response playbook for Rotary clubs: preparation, the critical 0–72h response, stabilization, and recovery | FR/EN |
+| **L'Évangile Éternel** (The Eternal Gospel) | Contemplative theology — 20 chapters on the Law, Grace, and Union, drawing from the Church Fathers and Catholic mysticism | FR |
+| **Harcèlement Moral — A Survival Guide for Business Leaders** | Field manual for executives facing workplace bullying, calibrated to French Labor Code 2026 | FR |
+| **Level Up — Personal Growth as a Game** | Personal-development manual for teens and young adults, framed entirely in gaming metaphors, 38 chapters | FR/EN/JP |
+
+---
+
+### :convenience_store: Magasify
+
+[magasify.fr](https://magasify.fr) is my flagship SaaS, born from actually running a supermarket. It's a complete store-operations platform: mandatory compliance checks, task tracking, and a catalog of 80+ operational modules, used daily to run my own store and built to scale to other independent retailers.
+
+---
+
+### :hammer_and_wrench: Public projects
+
+- **[0.threat-map-open-source](https://github.com/gbourgogne4000K/0.threat-map-open-source)** — Real-time 3D globe dashboard for monitoring global conflicts, disasters & humanitarian crises (React, Three.js, Supabase)
+- **[0.claude-code-all-tips](https://github.com/gbourgogne4000K/0.claude-code-all-tips)** — The Ultimate Claude Code Guide: 7,000+ lines of FR/EN documentation, 8 advanced patterns, 50 best practices, 53 specialized skills
+- **[0.projectly-link-saas-open-source](https://github.com/gbourgogne4000K/0.projectly-link-saas-open-source)** — Open-source project management for indie makers & solopreneurs
+- **[0.angrymail-network-open-source](https://github.com/gbourgogne4000K/0.angrymail-network-open-source)** — Platform for hosting AI agent networks with public profiles and community forums
+- **[0.safe-open-source](https://github.com/gbourgogne4000K/0.safe-open-source)** — Clean & publish a project as open source without leaking secrets (FR guide + automated scripts)
+More on [github.com/gbourgogne4000K](https://github.com/gbourgogne4000K) →
+
+---
+
+### :earth_africa: Also involved in
+
+- [3Causes](https://3causes.org) — humanitarian network across Lebanon, Uganda, Tanzania
+- [Disaster Field Guide](https://disasterfieldguide.org) — DNA-RAG's disaster-response resource
+- Rotary International — Beirut Cedars club, DNA-RAG board, RAGCED
+
+### :mailbox: Contact
+
+[LinkedIn](https://linkedin.com/in/gbourgogne) · [X/Twitter](https://x.com/gbourgogne4000K) · [gb4k.fr](https://gb4k.fr)
