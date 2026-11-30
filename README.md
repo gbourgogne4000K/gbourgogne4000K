@@ -15,8 +15,21 @@ My professional background is rooted in strategic intelligence, complex project 
 
 ### :books: Books
 
+<a href="https://www.amazon.fr/dp/B0HSDKY6Q4"><img src="assets/contre-espionnage-a-l-usage-des-civils.jpg" alt="Cover of Contre-espionnage à l'usage des civils" width="210" align="left"></a>
+
+**New: [Contre-espionnage à l'usage des civils](https://www.amazon.fr/dp/B0HSDKY6Q4)** (Counter-Espionage for Civilians)
+
+*Enquêter, révéler et tenir face à une grande entreprise*
+
+A manual for the person who sees something serious inside a large company and wants to disclose it without getting lost: how to investigate, document the facts, stay protected by the law, spot surveillance, and hold on over time. 30 chapters, 422 pages, built only on public, court-tested cases (LuxLeaks, Ikea France, Reality Winner, Arup). French law as of November 2026.
+
+Paperback and hardcover on [Amazon](https://www.amazon.fr/dp/B0HSDKY6Q4).
+
+<br clear="left">
+
 | Book | About | Language |
 |---|---|---|
+| **[Contre-espionnage à l'usage des civils](https://www.amazon.fr/dp/B0HSDKY6Q4)** (Counter-Espionage for Civilians) | Whistleblower's manual for facing a large company: investigate, disclose, stay protected, and hold on. 30 chapters, public court-tested cases | FR |
 | **Rotary Disaster — A Field Guide for Clubs** | Autonomous disaster-response playbook for Rotary clubs: preparation, the critical 0–72h response, stabilization, and recovery | FR/EN |
 | **L'Évangile Éternel** (The Eternal Gospel) | Contemplative theology — 20 chapters on the Law, Grace, and Union, drawing from the Church Fathers and Catholic mysticism | FR |
 | **Harcèlement Moral — A Survival Guide for Business Leaders** | Field manual for executives facing workplace bullying, calibrated to French Labor Code 2026 | FR |
