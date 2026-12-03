@@ -45,10 +45,6 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 ### :hammer_and_wrench: Public projects
 
-- **[0.threat-map-open-source](https://github.com/gbourgogne4000K/0.threat-map-open-source)** — Real-time 3D globe dashboard for monitoring global conflicts, disasters & humanitarian crises (React, Three.js, Supabase)
-- **[0.claude-code-all-tips](https://github.com/gbourgogne4000K/0.claude-code-all-tips)** — The Ultimate Claude Code Guide: 7,000+ lines of FR/EN documentation, 8 advanced patterns, 50 best practices, 53 specialized skills
-- **[0.projectly-link-saas-open-source](https://github.com/gbourgogne4000K/0.projectly-link-saas-open-source)** — Open-source project management for indie makers & solopreneurs
-- **[0.angrymail-network-open-source](https://github.com/gbourgogne4000K/0.angrymail-network-open-source)** — Platform for hosting AI agent networks with public profiles and community forums
 - **[0.safe-open-source](https://github.com/gbourgogne4000K/0.safe-open-source)** — Clean & publish a project as open source without leaking secrets (FR guide + automated scripts)
 More on [github.com/gbourgogne4000K](https://github.com/gbourgogne4000K) →
 
