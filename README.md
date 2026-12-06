@@ -46,6 +46,7 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 ### :hammer_and_wrench: Public projects
 
 - **[casse-rayon](https://github.com/gbourgogne4000K/casse-rayon)**: free standalone Windows app that finds the products losing money to waste in a store department (Mercalys export, single .exe, no database, all data stays on the PC)
+- **[RAMI](https://github.com/gbourgogne4000K/RAMI)**: free, fully local book layout studio for Amazon KDP authors. Paste your text, get a print-ready interior PDF, a cover with the exact spine width, and a Kindle EPUB (Windows package, no install, no account)
 - **[0.safe-open-source](https://github.com/gbourgogne4000K/0.safe-open-source)** — Clean & publish a project as open source without leaking secrets (FR guide + automated scripts)
 More on [github.com/gbourgogne4000K](https://github.com/gbourgogne4000K) →
 
