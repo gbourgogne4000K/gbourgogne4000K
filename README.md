@@ -28,7 +28,7 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 <br clear="left">
 
 <p>
-<a href="https://www.amazon.fr/s?k=9798167990814"><img src="assets/vous-n-achetez-que-74-pourcent.jpg" alt="Cover of Vous n'achetez que 74 %" width="150"></a>
+<a href="https://www.amazon.fr/dp/B0HTS5NSY4"><img src="assets/vous-n-achetez-que-74-pourcent.jpg" alt="Cover of Vous n'achetez que 74 %" width="150"></a>
 <a href="https://www.amazon.com/dp/B0HTSJD9T4"><img src="assets/rotary-club-guide-community-economic-development.jpg" alt="Cover of Rotary Club Guide: Community Economic Development" width="150"></a>
 <a href="https://github.com/gbourgogne4000K/RAGCED-training/tree/main/3-book-disaster-recovery"><img src="assets/rotary-club-guide-restarting-the-local-economy.jpg" alt="Cover of Rotary Club Guide: Restarting the Local Economy After a Disaster" width="150"></a>
 </p>
@@ -36,7 +36,7 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 | Book | About | Language | Paperback |
 |---|---|---|---|
 | **Contre-espionnage à l'usage des civils** (Counter-Espionage for Civilians) | Whistleblower's manual for facing a large company: investigate, disclose, stay protected, and hold on. 30 chapters, public court-tested cases | FR | [Amazon](https://www.amazon.fr/dp/B0HSDHCZGX) |
-| **Vous n'achetez que 74 %** (You Only Buy 74%) | Anatomy of participative franchising in French grocery retail, 384 pages | FR | [Amazon](https://www.amazon.fr/s?k=9798167990814) |
+| **Vous n'achetez que 74 %** (You Only Buy 74%) | Anatomy of participative franchising in French grocery retail, 384 pages | FR | [Amazon](https://www.amazon.fr/dp/B0HTS5NSY4) |
 | **Rotary Club Guide: Community Economic Development** | How Rotary clubs and districts can support local economic development: diagnosis, microfinance, skills, markets, financing, sustainability | EN/FR | [Amazon](https://www.amazon.com/dp/B0HTSJD9T4) · [free on GitHub](https://github.com/gbourgogne4000K/RAGCED-training/tree/main/4-book-economic-development) |
 | **Rotary Club Guide: Restarting the Local Economy After a Disaster** | Economic recovery after a disaster for Rotary clubs: assess the damage, restart, fund, and hand over | EN/FR | [Free on GitHub](https://github.com/gbourgogne4000K/RAGCED-training/tree/main/3-book-disaster-recovery) |
 | **Rotary Disaster — A Field Guide for Clubs** | Autonomous disaster-response playbook for Rotary clubs: preparation, the critical 0–72h response, stabilization, and recovery | FR/EN | [FR](https://www.amazon.fr/dp/B0HNTGHMMW) · [EN](https://www.amazon.fr/dp/B0HFP9BZZV) |
