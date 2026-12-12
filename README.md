@@ -27,9 +27,18 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 <br clear="left">
 
+<p>
+<a href="https://www.amazon.fr/s?k=9798167990814"><img src="assets/vous-n-achetez-que-74-pourcent.jpg" alt="Cover of Vous n'achetez que 74 %" width="150"></a>
+<a href="https://www.amazon.com/dp/B0HTSJD9T4"><img src="assets/rotary-club-guide-community-economic-development.jpg" alt="Cover of Rotary Club Guide: Community Economic Development" width="150"></a>
+<a href="https://github.com/gbourgogne4000K/RAGCED-training/tree/main/3-book-disaster-recovery"><img src="assets/rotary-club-guide-restarting-the-local-economy.jpg" alt="Cover of Rotary Club Guide: Restarting the Local Economy After a Disaster" width="150"></a>
+</p>
+
 | Book | About | Language | Paperback |
 |---|---|---|---|
 | **Contre-espionnage à l'usage des civils** (Counter-Espionage for Civilians) | Whistleblower's manual for facing a large company: investigate, disclose, stay protected, and hold on. 30 chapters, public court-tested cases | FR | [Amazon](https://www.amazon.fr/dp/B0HSDHCZGX) |
+| **Vous n'achetez que 74 %** (You Only Buy 74%) | Anatomy of participative franchising in French grocery retail, 384 pages | FR | [Amazon](https://www.amazon.fr/s?k=9798167990814) |
+| **Rotary Club Guide: Community Economic Development** | How Rotary clubs and districts can support local economic development: diagnosis, microfinance, skills, markets, financing, sustainability | EN/FR | [Amazon](https://www.amazon.com/dp/B0HTSJD9T4) · [free on GitHub](https://github.com/gbourgogne4000K/RAGCED-training/tree/main/4-book-economic-development) |
+| **Rotary Club Guide: Restarting the Local Economy After a Disaster** | Economic recovery after a disaster for Rotary clubs: assess the damage, restart, fund, and hand over | EN/FR | [Free on GitHub](https://github.com/gbourgogne4000K/RAGCED-training/tree/main/3-book-disaster-recovery) |
 | **Rotary Disaster — A Field Guide for Clubs** | Autonomous disaster-response playbook for Rotary clubs: preparation, the critical 0–72h response, stabilization, and recovery | FR/EN | [FR](https://www.amazon.fr/dp/B0HNTGHMMW) · [EN](https://www.amazon.fr/dp/B0HFP9BZZV) |
 | **L'Évangile Éternel** (The Eternal Gospel) | Contemplative theology — 20 chapters on the Law, Grace, and Union, drawing from the Church Fathers and Catholic mysticism | FR | [Amazon](https://www.amazon.fr/dp/B0GT4QBKHL) |
 | **Harcèlement Moral — A Survival Guide for Business Leaders** | Field manual for executives facing workplace bullying, calibrated to French Labor Code 2026 | FR | [Amazon](https://www.amazon.fr/dp/B0GRN8L365) |
@@ -48,6 +57,7 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 - **[casse-rayon](https://github.com/gbourgogne4000K/casse-rayon)**: free standalone Windows app that finds the products losing money to waste in a store department (Mercalys export, single .exe, no database, all data stays on the PC)
 - **[RAMI](https://github.com/gbourgogne4000K/RAMI)**: free, fully local book layout studio for Amazon KDP authors. Paste your text, get a print-ready interior PDF, a cover with the exact spine width, and a Kindle EPUB (Windows package, no install, no account)
 - **[hardware-toolkit](https://github.com/gbourgogne4000K/hardware-toolkit)**: French documentation of radio, SDR and hardware pentest gear, device by device (HackRF + PortaPack, RTL-SDR, Flipper Zero, Meshtastic, 3D printers…), with legal notes and printable cheat sheets. [Read it as a website](https://gbourgogne4000k.github.io/hardware-toolkit/)
+- **[RAGCED-training](https://github.com/gbourgogne4000K/RAGCED-training)**: free Rotary training programmes and books on community economic development and economic recovery after a disaster (slides, manuals, workshop sheets, sources, in English and French), free to use for any Rotary member
 - **[0.safe-open-source](https://github.com/gbourgogne4000K/0.safe-open-source)** — Clean & publish a project as open source without leaking secrets (FR guide + automated scripts)
 More on [github.com/gbourgogne4000K](https://github.com/gbourgogne4000K) →
 
