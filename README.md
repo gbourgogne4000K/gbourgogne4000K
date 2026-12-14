@@ -48,6 +48,8 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 ### :hammer_and_wrench: Public projects
 
+- **[disasterfieldguide](https://github.com/gbourgogne4000K/disasterfieldguide)**: free operational guide for Rotary clubs to prepare for and respond to disasters on their own (first 72 hours, emergency fund, 27 disaster cards, forms), in 16 languages, PDF and Markdown, with the source of the website. [Read it as a website](https://disasterfieldguide.org)<br>
+  <a href="https://github.com/gbourgogne4000K/disasterfieldguide"><img src="assets/disasterfieldguide.jpg" alt="Rotary Club Guide, Autonomous Disaster Response" width="300"></a>
 - **[casse-rayon](https://github.com/gbourgogne4000K/casse-rayon)**: free standalone Windows app that finds the products losing money to waste in a store department (Mercalys export, single .exe, no database, all data stays on the PC)
 - **[RAMI](https://github.com/gbourgogne4000K/RAMI)**: free, fully local book layout studio for Amazon KDP authors. Paste your text, get a print-ready interior PDF, a cover with the exact spine width, and a Kindle EPUB (Windows package, no install, no account)
 - **[hardware-toolkit](https://github.com/gbourgogne4000K/hardware-toolkit)**: French documentation of radio, SDR and hardware pentest gear, device by device (HackRF + PortaPack, RTL-SDR, Flipper Zero, Meshtastic, 3D printers…), with legal notes and printable cheat sheets. [Read it as a website](https://gbourgogne4000k.github.io/hardware-toolkit/)
