@@ -48,13 +48,33 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 ### :hammer_and_wrench: Public projects
 
-- **[disasterfieldguide](https://github.com/gbourgogne4000K/disasterfieldguide)**: free operational guide for Rotary clubs to prepare for and respond to disasters on their own (first 72 hours, emergency fund, 27 disaster cards, forms), in 16 languages, PDF and Markdown, with the source of the website. [Read it as a website](https://disasterfieldguide.org)<br>
-  <a href="https://github.com/gbourgogne4000K/disasterfieldguide"><img src="assets/disasterfieldguide.jpg" alt="Rotary Club Guide, Autonomous Disaster Response" width="300"></a>
-- **[casse-rayon](https://github.com/gbourgogne4000K/casse-rayon)**: free standalone Windows app that finds the products losing money to waste in a store department (Mercalys export, single .exe, no database, all data stays on the PC)
-- **[RAMI](https://github.com/gbourgogne4000K/RAMI)**: free, fully local book layout studio for Amazon KDP authors. Paste your text, get a print-ready interior PDF, a cover with the exact spine width, and a Kindle EPUB (Windows package, no install, no account)
-- **[hardware-toolkit](https://github.com/gbourgogne4000K/hardware-toolkit)**: French documentation of radio, SDR and hardware pentest gear, device by device (HackRF + PortaPack, RTL-SDR, Flipper Zero, Meshtastic, 3D printers…), with legal notes and printable cheat sheets. [Read it as a website](https://gbourgogne4000k.github.io/hardware-toolkit/)
-- **[RAGCED-training](https://github.com/gbourgogne4000K/RAGCED-training)**: free Rotary training programmes and books on community economic development and economic recovery after a disaster (slides, manuals, workshop sheets, sources, in English and French), free to use for any Rotary member
-- **[0.safe-open-source](https://github.com/gbourgogne4000K/0.safe-open-source)** — Clean & publish a project as open source without leaking secrets (FR guide + automated scripts)
+<table>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/disasterfieldguide"><img src="assets/projet-disasterfieldguide.jpg" alt="disasterfieldguide" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/disasterfieldguide">disasterfieldguide</a></b><br>Free operational guide for Rotary clubs to prepare for and respond to disasters on their own (first 72 hours, emergency fund, 27 disaster cards, forms), in 16 languages, PDF and Markdown, with the source of the website.<br><a href="https://disasterfieldguide.org">Read it as a website</a></td>
+</tr>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/casse-rayon"><img src="assets/projet-casse-rayon.jpg" alt="casse-rayon" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/casse-rayon">casse-rayon</a></b><br>Free standalone Windows app that finds the products losing money to waste in a store department (Mercalys export, single .exe, no database, all data stays on the PC).</td>
+</tr>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/RAMI"><img src="assets/projet-rami.jpg" alt="RAMI" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/RAMI">RAMI</a></b><br>Free, fully local book layout studio for Amazon KDP authors. Paste your text, get a print-ready interior PDF, a cover with the exact spine width, and a Kindle EPUB (Windows package, no install, no account).</td>
+</tr>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/hardware-toolkit"><img src="assets/projet-hardware-toolkit.jpg" alt="hardware-toolkit" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/hardware-toolkit">hardware-toolkit</a></b><br>French documentation of radio, SDR and hardware pentest gear, device by device (HackRF + PortaPack, RTL-SDR, Flipper Zero, Meshtastic, 3D printers…), with legal notes and printable cheat sheets.<br><a href="https://gbourgogne4000k.github.io/hardware-toolkit/">Read it as a website</a></td>
+</tr>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/RAGCED-training"><img src="assets/projet-ragced-training.jpg" alt="RAGCED-training" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/RAGCED-training">RAGCED-training</a></b><br>Free Rotary training programmes and books on community economic development and economic recovery after a disaster (slides, manuals, workshop sheets, sources, in English and French), free to use for any Rotary member.</td>
+</tr>
+<tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/0.safe-open-source"><img src="assets/projet-safe-open-source.jpg" alt="0.safe-open-source" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/0.safe-open-source">0.safe-open-source</a></b><br>Clean and publish a project as open source without leaking secrets (French guide and automated scripts).</td>
+</tr>
+</table>
+
 More on [github.com/gbourgogne4000K](https://github.com/gbourgogne4000K) →
 
 ---
