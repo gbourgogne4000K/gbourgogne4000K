@@ -50,6 +50,10 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 <table>
 <tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/vols-japon"><img src="assets/projet-vols-japon.jpg" alt="vols-japon" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/vols-japon">vols-japon</a></b><br>Animated map of flights from Japan, with planes moving on published timetables and a clock you can speed up. Pick an airport or a whole region to see every direct destination (single HTML file, works offline, interface in French).<br><a href="https://gbourgogne4000k.github.io/vols-japon/">Open the map</a></td>
+</tr>
+<tr>
 <td width="300"><a href="https://github.com/gbourgogne4000K/disasterfieldguide"><img src="assets/projet-disasterfieldguide.jpg" alt="disasterfieldguide" width="300"></a></td>
 <td><b><a href="https://github.com/gbourgogne4000K/disasterfieldguide">disasterfieldguide</a></b><br>Free operational guide for Rotary clubs to prepare for and respond to disasters on their own (first 72 hours, emergency fund, 27 disaster cards, forms), in 16 languages, PDF and Markdown, with the source of the website.<br><a href="https://disasterfieldguide.org">Read it as a website</a></td>
 </tr>
