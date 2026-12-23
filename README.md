@@ -50,6 +50,10 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 <table>
 <tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/boussole-70-public"><img src="assets/projet-boussole-70.jpg" alt="boussole-70" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/boussole-70-public">boussole-70</a></b><br>Decision-support prototype for a French fire and rescue service, built only on public data: a map of how fast help arrives at any hour, what-if scenarios, and a minute-by-minute replay of a call-out. Independent project, not an official tool (interface in French).<br><a href="https://boussole-70.netlify.app/">Open the demo</a></td>
+</tr>
+<tr>
 <td width="300"><a href="https://github.com/gbourgogne4000K/vols-japon"><img src="assets/projet-vols-japon.jpg" alt="vols-japon" width="300"></a></td>
 <td><b><a href="https://github.com/gbourgogne4000K/vols-japon">vols-japon</a></b><br>Animated map of flights from Japan, with planes moving on published timetables and a clock you can speed up. Pick an airport or a whole region to see every direct destination (single HTML file, works offline, interface in French).<br><a href="https://gbourgogne4000k.github.io/vols-japon/">Open the map</a></td>
 </tr>
