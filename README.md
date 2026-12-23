@@ -50,6 +50,10 @@ Available on Amazon: [paperback](https://www.amazon.fr/dp/B0HSDHCZGX) · [hardco
 
 <table>
 <tr>
+<td width="300"><a href="https://github.com/gbourgogne4000K/chasseur-de-fantomes"><img src="assets/projet-chasseur-de-fantomes.jpg" alt="chasseur-de-fantomes" width="300"></a></td>
+<td><b><a href="https://github.com/gbourgogne4000K/chasseur-de-fantomes">chasseur-de-fantomes</a></b><br>Augmented reality ghost-hunting game for Android: find haunted houses on a 3D map of your real neighbourhood, then catch the ghosts through your camera. Uses the microphone, motion sensors and magnetometer; no account, no tracking (interface in French).<br><a href="https://github.com/gbourgogne4000K/chasseur-de-fantomes/releases/latest">Download the app (APK)</a></td>
+</tr>
+<tr>
 <td width="300"><a href="https://github.com/gbourgogne4000K/boussole-70-public"><img src="assets/projet-boussole-70.jpg" alt="boussole-70" width="300"></a></td>
 <td><b><a href="https://github.com/gbourgogne4000K/boussole-70-public">boussole-70</a></b><br>Decision-support prototype for a French fire and rescue service, built only on public data: a map of how fast help arrives at any hour, what-if scenarios, and a minute-by-minute replay of a call-out. Independent project, not an official tool (interface in French).<br><a href="https://boussole-70.netlify.app/">Open the demo</a></td>
 </tr>
